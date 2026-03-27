@@ -1,0 +1,62 @@
+@use '@angular/material' as mat;
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+:root {
+  --primary-color: #3f51b5;
+  --accent-color: #ff4081;
+  --warn-color: #f44336;
+}
+
+.page-container {
+  padding: 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mt-16 {
+  margin-top: 16px;
+}
+
+.mb-16 {
+  margin-bottom: 16px;
+}
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+
+.category-chip {
+  &.important { background-color: #2196f3; color: white; }
+  &.urgent { background-color: #f44336; color: white; }
+  &.work { background-color: #4caf50; color: white; }
+  &.personal { background-color: #ff9800; color: white; }
+  &.spam { background-color: #9e9e9e; color: white; }
+}
+
+.intent-chip {
+  &.meeting { background-color: #9c27b0; color: white; }
+  &.task { background-color: #00bcd4; color: white; }
+  &.followup { background-color: #ff5722; color: white; }
+  &.complaint { background-color: #795548; color: white; }
+  &.inquiry { background-color: #607d8b; color: white; }
+}
